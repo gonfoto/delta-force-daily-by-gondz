@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027/01/01 02:56",
+  "last_updated": "2027-01-01 07:47:06",
   "passwords": [
     {
       "map": "Zero Dam",
@@ -7,23 +7,23 @@
     },
     {
       "map": "Layali Grove",
-      "code": "6530"
+      "code": "7752"
     },
     {
       "map": "Brakkesh",
-      "code": "7670"
+      "code": "0141"
     },
     {
       "map": "Space City",
-      "code": "8583"
+      "code": "2678"
     },
     {
       "map": "Tide Prison",
-      "code": "3445"
+      "code": "0758"
     },
     {
       "map": "AZ3",
-      "code": "4345"
+      "code": "6205"
     }
   ]
 }
